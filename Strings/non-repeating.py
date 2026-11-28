@@ -13,6 +13,8 @@ for i in text:
         print("First non-repeating character is: ",i)
         break
 
+#using count function
+
 for i in text:
     if text.count(i) == 1:
         print("First non-repaeting character is: ",i)
