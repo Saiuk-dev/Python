@@ -10,5 +10,5 @@ for i in list1:
 print(common)
 
 #if Order Does not matters 
-c2 = list(set(list1) & set(list2))
+c2 = (set(list1) & set(list2))
 print(c2)

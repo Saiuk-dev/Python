@@ -12,3 +12,5 @@ for i in words:
 most_frequent = max(frequency,key=frequency.get)
 print("Most frequent word: ", most_frequent)
 print("Frequency: ", frequency[most_frequent])
+print(words)
+print(max(frequency))

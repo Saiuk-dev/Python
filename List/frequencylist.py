@@ -11,7 +11,7 @@ for i in numbers:
 print(frequency)
 
 
-frequency1 = {}
+frequency1 = {} 
 
 for i in numbers:
     frequency1[i] = numbers.count(i)

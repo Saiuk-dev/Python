@@ -9,3 +9,4 @@ for i in text:
         frequency[i] = 1
 
 print(frequency)
+print(text.upper())
