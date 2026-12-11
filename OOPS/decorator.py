@@ -1,6 +1,6 @@
 def decorator(func):
 
-    def wrapper():
+    def wrapper(*args,**kwargs):
         print("Function Started")
 
         func()
