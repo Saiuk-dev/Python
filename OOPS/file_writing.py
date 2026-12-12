@@ -1,10 +1,17 @@
-#python writing files
-employees = ["Eugene", "Squidward", "Spongebob", "Patrick"]
-#txt_data = "Khabib"
+import json
 
-file_path = "Output.txt"
+employee = {
+    "name": "Spongebob",
+    "age": 30,
+    "job": "cook"
+}
 
-with open(file_path,"a") as file:
-    for i in employees:
-        file.write(i+"\n")
-    print(f"txt file '{file_path}' Was created")
+file_path = "C:/Users/sai ukarande/Downloads/Python/output.json"
+
+try:
+
+    with open(file_path, "w") as file:
+        json.dump(employee,file, indent=4)
+        print(f"json file '{file_path}' was created")
+except FileExistsError:
+    print("That file already exists!")
