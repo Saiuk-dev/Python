@@ -1,14 +1,7 @@
-age = 20
-has_id = True
+nums = [10,20,30,40,50,60,70,80,90,100]
 
-if age >= 18:
-    if has_id:
-        print("Entry allowed")
-    else:
-        print("ID required")
-else:
-    print("Underage")
-
+for index,num in enumerate(nums,start = 1):
+    print(index,num)
 
 #git add 
 #git commit -m "Tp"
