@@ -1,10 +1,15 @@
-marks = int(input("Enter your marks here "))
+age = 20
+has_id = True
 
-if marks >= 90:
-    print("A")
-elif marks >= 70:
-    print("B")
-elif marks >= 50:
-    print("C")
+if age >= 18:
+    if has_id:
+        print("Entry allowed")
+    else:
+        print("ID required")
 else:
-    print("Fail")
+    print("Underage")
+
+
+#git add 
+#git commit -m "Tp"
+#git push origin main
